@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mantra-pariksha"
+version = "1.0.0"
+description = "Offline password strength auditor with pattern detection, crack-time estimates, HIBP k-anonymity check and passphrase generator."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sushanth Kasturi" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+
+[project.scripts]
+mantra-pariksha = "mantra_pariksha.cli:main"
+
+[tool.setuptools]
+packages = ["mantra_pariksha"]
+
+[tool.setuptools.package-data]
+mantra_pariksha = ["data/*.txt"]
